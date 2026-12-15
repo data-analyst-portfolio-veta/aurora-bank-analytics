@@ -10,7 +10,7 @@
 
 ### Интерактивный дашборд
 
-[ОТКРЫТЬ ДАШБОРД AURORA BANK →]([https://datalens.yandex/n5pm5s4pzx046?_share_link=public&_embedded=1&_theme=light&_bg_color=F1EFF8&_widgets_bg_color=FFFFFF](https://datalens.yandex/n5pm5s4pzx046?_no_controls=1&_theme=light))
+[ОТКРЫТЬ ДАШБОРД AURORA BANK →][https://datalens.yandex/n5pm5s4pzx046?_share_link=public&_embedded=1&_theme=light&_bg_color=F1EFF8&_widgets_bg_color=FFFFFF](https://datalens.yandex/n5pm5s4pzx046?_no_controls=1&_theme=light)
 
 Интерактивная визуализация ключевых банковских показателей, динамики транзакций, клиентских сегментов, эффективности каналов обслуживания и комиссионных доходов.
 
