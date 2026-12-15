@@ -1,0 +1,5 @@
+channel_name,total_transactions,failed_transactions,failure_rate_pct
+ATM,12466,1055,8.46
+Mobile App,12289,1025,8.34
+Online Banking,12704,1028,8.09
+Branch,12541,983,7.84

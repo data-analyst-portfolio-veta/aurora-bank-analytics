@@ -1,0 +1,5 @@
+channel_name,successful_transactions,commission_revenue,avg_commission
+Online Banking,11676,579401.68,49.62
+Branch,11558,576699.32,49.90
+ATM,11411,573015.23,50.22
+Mobile App,11264,558578.23,49.59

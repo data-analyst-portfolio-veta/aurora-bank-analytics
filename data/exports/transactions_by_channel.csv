@@ -1,0 +1,5 @@
+channel_name,transactions_count,successful_transactions,failed_transactions,success_rate_pct,successful_turnover,commission_revenue
+Online Banking,12704,11676,1028,91.91,292705369.85,579401.68
+Branch,12541,11558,983,92.16,287636991.10,576699.32
+ATM,12466,11411,1055,91.54,285570767.41,573015.23
+Mobile App,12289,11264,1025,91.66,281998138.69,558578.23

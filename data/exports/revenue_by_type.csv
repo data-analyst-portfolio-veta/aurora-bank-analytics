@@ -1,0 +1,5 @@
+transaction_type,successful_transactions,successful_turnover,commission_revenue,avg_commission
+Payment,18310,459177576.97,914726.81,49.96
+Transfer,13854,345481628.01,688646.83,49.71
+Withdrawal,9069,227451483.50,452606.47,49.91
+Deposit,4676,115800578.57,231714.35,49.55

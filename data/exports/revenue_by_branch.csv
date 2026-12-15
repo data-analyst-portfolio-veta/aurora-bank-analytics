@@ -1,0 +1,9 @@
+branch_name,city,successful_transactions,successful_turnover,commission_revenue,avg_commission
+Volga Branch,Kazan,5850,146368822.59,296019.03,50.60
+Siberia Branch,Novosibirsk,5913,146767245.50,294205.96,49.76
+East Branch,Vladivostok,5865,146365781.87,289929.05,49.43
+Bashkiria Branch,Ufa,5815,144395879.61,289385.93,49.77
+South Branch,Krasnodar,5775,146198173.59,287394.68,49.77
+North Branch,Saint Petersburg,5652,139785992.70,278706.34,49.31
+Central Office,Moscow,5507,136932120.02,277158.59,50.33
+Ural Branch,Yekaterinburg,5532,141097251.17,274894.88,49.69
