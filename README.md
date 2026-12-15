@@ -10,7 +10,7 @@
 
 ### Интерактивный дашборд
 
-<a href="https://datalens.yandex" rel="noreferrer" target="_blank">Посмотреть дашборд</a>
+<a href="https://datalens.yandex/n5pm5s4pzx046?_embedded=1&_no_controls=1&_theme=light" rel="noreferrer" target="_blank">Посмотреть дашборд</a>
 
 
 
